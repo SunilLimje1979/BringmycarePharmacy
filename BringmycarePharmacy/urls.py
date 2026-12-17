@@ -1,5 +1,5 @@
 """
-URL configuration for DrishtiPharmacy project.
+URL configuration for BringmycarePharmacy project.
 
 The `urlpatterns` list routes URLs to views. For more information please see:
     https://docs.djangoproject.com/en/5.0/topics/http/urls/
@@ -20,6 +20,6 @@ from django.conf import settings
 from django.conf.urls.static import static
 
 urlpatterns = [
-    path('DrishtiPharmacy/admin/', admin.site.urls),
-    path('DrishtiPharmacy/',include('pharma.urls')),
+    path('BringmycarePharmacy/admin/', admin.site.urls),
+    path('BringmycarePharmacy/',include('pharma.urls')),
 ]+ static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)

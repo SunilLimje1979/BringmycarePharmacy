@@ -196,7 +196,7 @@
                     activeCard = this; // Update active card
                     
                     // Make an AJAX request with the doctor ID
-                    fetch(`/DrishtiPharmacy/get_patient_under_doctor/${doctorId }`)
+                    fetch(`/BringmycarePharmacy/get_patient_under_doctor/${doctorId }`)
                         .then(response => response.text())
                         .then(html => {
                             getpatientdetails.innerHTML = html;
